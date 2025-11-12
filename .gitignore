@@ -1,0 +1,21 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Python compiled files
+*.so
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
